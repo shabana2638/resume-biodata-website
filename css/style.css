@@ -1,0 +1,674 @@
+
+/* =================================
+   RESUME & BIO-DATA WEBSITE
+   Lavender and White Theme
+================================= */
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #faf9ff;
+    color: #302b40;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 3px 15px rgba(80, 55, 120, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #7653a6;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #423b50;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #9874c8;
+}
+
+/* Home Section */
+.home {
+    max-width: 1200px;
+    min-height: 75vh;
+    margin: auto;
+    padding: 70px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.home-content {
+    max-width: 620px;
+}
+
+.welcome {
+    color: #9874c8;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #42305f;
+    margin-bottom: 15px;
+}
+
+.home-content h2 {
+    font-size: 21px;
+    color: #9273b9;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.home-content > p:not(.welcome) {
+    font-size: 16px;
+    color: #716b7c;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.home-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #8866b5;
+    color: white;
+    text-decoration: none;
+    padding: 13px 26px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #67468f;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #7653a6;
+    border: 2px solid #8866b5;
+}
+
+.btn-outline:hover {
+    background-color: #8866b5;
+    color: white;
+}
+
+/* Profile Image Area */
+/* Decorative Homepage Design */
+
+.home-decoration {
+    width: 350px;
+    height: 350px;
+    background: linear-gradient(135deg, #e9dff8, #cbb6e9);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.decoration-circle {
+    width: 260px;
+    height: 260px;
+    border: 2px solid #8866b5;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.decoration-circle span {
+    color: #9874c8;
+    letter-spacing: 5px;
+    font-size: 16px;
+}
+
+.decoration-circle h2 {
+    color: #42305f;
+    font-size: 27px;
+}
+
+.decoration-circle p {
+    color: #7653a6;
+    font-size: 13px;
+}
+
+/* Footer */
+footer {
+    background-color: #42305f;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+        .home-decoration {
+        width: 250px;
+        height: 250px;
+    }
+
+    .decoration-circle {
+        width: 190px;
+        height: 190px;
+    }
+
+    .decoration-circle h2 {
+        font-size: 21px;
+    }
+}
+
+
+/* Common Content Pages */
+.content-page {
+    max-width: 1000px;
+    min-height: 75vh;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    color: #42305f;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.page-heading > p:last-child {
+    color: #716b7c;
+}
+
+.about-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(80, 55, 120, 0.08);
+}
+
+.about-card h2 {
+    color: #7653a6;
+    font-size: 22px;
+    margin: 20px 0 10px;
+}
+
+.about-card h2:first-child {
+    margin-top: 0;
+}
+
+.about-card p,
+.about-card li {
+    color: #716b7c;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.about-card ul {
+    padding-left: 25px;
+}
+
+@media (max-width: 768px) {
+    .content-page {
+        padding: 35px 18px;
+    }
+
+    .page-heading h1 {
+        font-size: 30px;
+    }
+
+    .about-card {
+        padding: 22px;
+    }
+}
+
+/* Resume Table */
+.resume-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.resume-table th,
+.resume-table td {
+    border: 1px solid #e5dcef;
+    padding: 13px;
+    text-align: left;
+}
+
+.resume-table th {
+    background-color: #eee7f8;
+    color: #42305f;
+}
+
+.resume-table td {
+    color: #716b7c;
+}
+
+@media (max-width: 600px) {
+    .resume-table th,
+    .resume-table td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
+
+/* Contact Form */
+.contact-card {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-card label {
+    color: #42305f;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.contact-card input,
+.contact-card textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d9cbe9;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    background: #fdfcff;
+}
+
+.contact-card input:focus,
+.contact-card textarea:focus {
+    outline: none;
+    border-color: #8866b5;
+}
+
+.contact-card textarea {
+    resize: vertical;
+}
+
+.contact-card button {
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+#formMessage {
+    color: #527b55;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+/* Resume Project Headings */
+.about-card h3 {
+    color: #67468f;
+    font-size: 17px;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.about-card h3 + p {
+    margin-bottom: 15px;
+}
+
+/* Professional Resume Header and Entries */
+
+.resume-header {
+    text-align: center;
+    padding: 15px 10px 25px;
+    border-bottom: 2px solid #e5dcef;
+    margin-bottom: 25px;
+}
+
+.resume-header h2 {
+    font-size: 30px;
+    color: #42305f;
+    letter-spacing: 3px;
+}
+
+.resume-header p {
+    margin: 5px 0;
+}
+
+.resume-header a {
+    color: #7653a6;
+    text-decoration: none;
+}
+
+.resume-entry {
+    border-left: 3px solid #a68acb;
+    padding-left: 18px;
+    margin: 20px 0;
+}
+
+.resume-entry h3 {
+    color: #67468f;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.resume-entry p,
+.resume-entry li {
+    margin-bottom: 7px;
+}
+
+.resume-entry ul {
+    padding-left: 22px;
+}
+
+@media (max-width: 600px) {
+    .resume-header h2 {
+        font-size: 25px;
+    }
+
+    .resume-header p {
+        overflow-wrap: anywhere;
+    }
+}
+
+/* Contact Details */
+
+.contact-details {
+    background-color: #f7f3fc;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 15px 0 30px;
+}
+
+.contact-details p {
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-details a {
+    color: #7653a6;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+/* =================================
+   PROFESSIONAL RESUME PAGE
+================================= */
+
+.resume-page {
+    padding: 35px 20px;
+    background: #f3eff9;
+}
+
+.resume-sheet {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 35px 42px;
+    background: #ffffff;
+    border: 1px solid #ded8e8;
+    border-radius: 4px;
+    box-shadow: 0 8px 30px rgba(65, 45, 90, 0.09);
+    color: #33313a;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Header with photo */
+
+.resume-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    min-height: 145px;
+    border: 1px solid #bdb5ca;
+    margin-bottom: 24px;
+}
+
+.resume-personal {
+    flex: 1;
+    padding: 18px 20px;
+    align-self: center;
+}
+
+.resume-personal h1 {
+    color: #302b3a;
+    font-size: 27px;
+    letter-spacing: 1.5px;
+    margin: 0 0 5px;
+}
+
+.resume-personal p {
+    margin: 3px 0;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.resume-personal a {
+    color: #7653a6;
+    text-decoration: none;
+}
+
+.resume-personal a:hover {
+    text-decoration: underline;
+}
+
+.resume-photo {
+    width: 150px;
+    min-width: 150px;
+    border-left: 1px solid #bdb5ca;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+}
+
+.resume-photo img {
+    width: 125px;
+    height: 130px;
+    object-fit: cover;
+    object-position: center top;
+    border: 1px solid #ded8e8;
+}
+
+/* Resume sections */
+
+.resume-section {
+    margin-bottom: 17px;
+}
+
+.resume-section h2 {
+    color: #51406b;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-bottom: 1.5px solid #7653a6;
+    padding-bottom: 4px;
+    margin: 0 0 9px;
+    letter-spacing: 0.4px;
+}
+
+.resume-section p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+.resume-section strong {
+    color: #302b3a;
+}
+
+/* Education and project entries */
+
+.resume-entry {
+    margin-bottom: 11px;
+    font-size: 13px;
+}
+
+.resume-entry-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+}
+
+.resume-entry-heading span {
+    white-space: nowrap;
+    color: #55505f;
+}
+
+.resume-entry p {
+    margin: 3px 0;
+}
+
+.resume-entry ul,
+.resume-section ul {
+    padding-left: 22px;
+    margin: 4px 0;
+}
+
+.resume-entry li,
+.resume-section li {
+    font-size: 13px;
+    margin-bottom: 3px;
+}
+
+/* Languages and interests */
+
+.resume-last-section {
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.resume-last-section p {
+    margin: 6px 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+    .resume-page {
+        padding: 15px 8px;
+    }
+
+    .resume-sheet {
+        padding: 18px 14px;
+    }
+
+    .resume-top {
+        min-height: 120px;
+    }
+
+    .resume-personal {
+        padding: 12px 9px;
+    }
+
+    .resume-personal h1 {
+        font-size: 21px;
+    }
+
+    .resume-personal p {
+        font-size: 11px;
+    }
+
+    .resume-photo {
+        width: 105px;
+        min-width: 105px;
+        padding: 5px;
+    }
+
+    .resume-photo img {
+        width: 88px;
+        height: 105px;
+    }
+
+    .resume-entry-heading {
+        flex-direction: column;
+        gap: 1px;
+    }
+
+    .resume-sheet {
+        font-size: 13px;
+    }
+}
+
+/* Print-friendly resume */
+
+@media print {
+    header,
+    footer {
+        display: none;
+    }
+
+    .resume-page {
+        padding: 0;
+        background: #ffffff;
+    }
+
+    .resume-sheet {
+        max-width: none;
+        border: none;
+        box-shadow: none;
+        padding: 10px;
+    }
+}
+
